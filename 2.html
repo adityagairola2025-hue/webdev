@@ -1,0 +1,164 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department of Computer Science – Ramanujan College</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+    header {
+      background-color: #004080;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      background-color: #333;
+      overflow: hidden;
+    }
+    nav a {
+      float: left;
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: #ddd;
+      color: black;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+      color: #004080;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+    .highlight {
+      background-color: #e0f7fa;
+      border-left: 5px solid #004080;
+      padding: 10px;
+      margin: 10px 0;
+    }
+    .scrolling-text {
+      width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      box-sizing: border-box;
+      background-color: #004080;
+      color: white;
+      padding: 10px 0;
+      margin-bottom: 20px;
+    }
+    .scrolling-text p {
+      display: inline-block;
+      animation: scroll-left 10s linear infinite;
+    }
+    @keyframes scroll-left {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+    .content-section {
+      margin-bottom: 20px;
+    }
+    .content-section ul {
+      list-style-type: square;
+      margin-left: 20px;
+    }
+    .content-section ul li {
+      margin-bottom: 8px;
+    }
+    .content-section a {
+      color: #004080;
+      text-decoration: none;
+    }
+    .content-section a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Department of Computer Science</h1>
+    <p>Ramanujan College, University of Delhi</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <div class="scrolling-text">
+      <p>Admissions for the academic year 2025-2026 are now open. Please visit the <a href="https://ramanujancollege.ac.in/" target="_blank" style="color: yellow;">official website</a> for more details.</p>
+    </div>
+
+    <section id="about" class="content-section">
+      <h2>About Us</h2>
+      <p>The Department of Computer Science at Ramanujan College offers a dynamic and comprehensive curriculum designed to equip students with the skills and knowledge necessary to excel in the rapidly evolving field of technology. Our faculty members are experienced professionals dedicated to providing quality education and fostering innovation.</p>
+    </section>
+
+    <section id="programs" class="content-section">
+      <h2>Academic Programs</h2>
+      <p>We offer the following undergraduate programs:</p>
+      <ul>
+        <li><strong>Bachelor of Science (B.Sc.) in Computer Science</strong></li>
+        <li><strong>Bachelor of Computer Applications (BCA)</strong></li>
+      </ul>
+      <p>For more information on course structure and admission requirements, please visit our <a href="https://ramanujancollege.ac.in/" target="_blank">official website</a>.</p>
+    </section>
+
+    <section id="facilities" class="content-section">
+      <h2>Facilities</h2>
+      <p>Our department is equipped with state-of-the-art facilities to enhance the learning experience:</p>
+      <ul>
+        <li>Modern Computer Labs with high-speed internet access</li>
+        <li>Access to the latest software and programming tools</li>
+        <li>Dedicated spaces for group discussions and projects</li>
+        <li>Regular workshops and seminars with industry experts</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="content-section">
+      <h2>Contact Information</h2>
+      <p>Email: <a href="mailto:cs@ramanujancollege.ac.in">cs@ramanujancollege.ac.in</a></p>
+      <p>Phone: +91 11 2643 0192</p>
+      <p>Address: Block H, CR Park Main Road, Kalkaji, New Delhi – 110019</p>
+    </section>
+
+    <div class="highlight">
+      <p><strong>Notice:</strong> Admissions for the academic year 2025-2026 are now open. Please visit the <a href="https://ramanujancollege.ac.in/" target="_blank">official website</a> for more details.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Ramanujan College – Department of Computer Science</p>
+  </footer>
+
+</body>
+</html>
